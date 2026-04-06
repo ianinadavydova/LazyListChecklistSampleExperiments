@@ -1,0 +1,7 @@
+# Project exclude paths
+/.gradle/
+/build/
+/composeApp/build/
+/composeApp/build/classes/kotlin/jvm/main/
+/composeApp/build/classes/kotlin/jvm/test/
+/composeApp/build/classes/kotlin/wasmJs/main/
